@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raquel Padilha, psicanalista</title>
+<meta name="description" content="Ansiedade, pânico e exaustão têm uma origem. A psicanalista Raquel Padilha investiga essa origem com você na Sessão de Clareza 3D.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,100;1,9..144,300..500,100&family=Ephesis&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+:root{
+  --linho:#efe4de;      /* fundo: linho rosado */
+  --papel:#faf4ee;      /* a folha da carta */
+  --rosa:#e8d8cf;       /* linho mais fundo */
+  --champanhe:#e6d3b3;
+  --ouro:#b8925a;       /* traços e detalhes */
+  --ouro-tx:#86642f;    /* ouro para texto sobre claro */
+  --cafe:#2b1a12;
+  --cafe2:#3a2519;
+  --tinta:#3a271c;
+  --suave:#6f5849;
+  --serif:'Fraunces',Georgia,serif;
+  --mao:'Ephesis',cursive;
+  --assina:'Mrs Saint Delafield',cursive;
+  --ease:cubic-bezier(.6,0,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--serif);font-variation-settings:'SOFT' 100;font-weight:350;font-size:18.5px;line-height:1.65;color:var(--tinta);background:var(--linho);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:4px;border-radius:3px}
+h1,h2,h3{font-weight:300;line-height:1.08;letter-spacing:-.012em;color:var(--cafe);text-wrap:balance}
+h2{font-size:clamp(40px,5.2vw,68px)}
+h3{font-size:clamp(24px,2.3vw,30px);line-height:1.2}
+p{text-wrap:pretty}
+.w{max-width:1160px;margin:0 auto;padding:0 32px}
+.sec{padding:clamp(88px,11vw,150px) 0}
+.lede{font-size:clamp(20px,1.7vw,23px);line-height:1.55;max-width:31em;color:var(--suave)}
+.mao{font-family:var(--mao);font-weight:400;color:var(--ouro-tx);line-height:1.1}
+.papel{background:var(--papel);position:relative;isolation:isolate}
+.papel:before,.grao:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .42 0 0 0 0 .32 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grao{position:relative;isolation:isolate}
+
+/* botões: discretos, de papelaria */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;font-size:17px;font-weight:400;line-height:1.2;
+  padding:15px 26px 16px;border-radius:6px;background:var(--cafe);color:var(--champanhe);border:1px solid var(--cafe);transition:background .3s,color .3s}
+.btn:hover{background:var(--cafe2)}
+.btn.claro{background:var(--champanhe);color:var(--cafe);border-color:var(--champanhe)}
+.btn.claro:hover{background:#f0e2c8}
+.traco{font-size:17.5px;text-decoration:none;color:var(--cafe);padding-bottom:6px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 8' preserveAspectRatio='none'%3E%3Cpath d='M1 5.5C40 2.5 80 6.5 120 4S180 2.6 199 4.2' fill='none' stroke='%23b8925a' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E") left bottom/100% 7px no-repeat}
+.traco:hover{color:var(--ouro-tx)}
+.traco.claro{color:var(--champanhe)}
+
+/* ---------------- ABERTURA ---------------- */
+.topo{display:flex;justify-content:space-between;align-items:center;padding-top:26px}
+.topo img{width:210px;height:auto}
+.topo a{font-size:16px}
+.abertura{padding:clamp(4px,1vw,14px) 0 clamp(80px,9vw,120px)}
+.abertura .grade{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(40px,6vw,96px);align-items:center}
+.saudacao{font-size:clamp(28px,2.6vw,36px);margin-bottom:14px}
+.abertura h1{font-size:clamp(50px,5.7vw,84px);line-height:1;letter-spacing:-.02em;font-weight:300}
+.abertura .carta{margin-top:30px;max-width:30em;font-size:clamp(19px,1.55vw,21px);color:var(--suave)}
+.assinatura{font-family:var(--assina);font-weight:400;color:var(--cafe);line-height:1;display:inline-block}
+.abertura .assinatura{font-size:clamp(64px,6vw,84px);margin:8px 0 0 -4px}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:30px}
+.quem{margin-top:34px;font-size:15.5px;color:var(--suave);max-width:28em;padding-top:18px;border-top:1px solid rgba(184,146,90,.35)}
+
+.arco{position:relative;justify-self:center;width:min(100%,400px)}
+.arco .moldura{position:relative;border-radius:999px 999px 10px 10px;overflow:hidden;aspect-ratio:4/5.3;background:var(--rosa)}
+.arco img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.arco:before{content:"";position:absolute;inset:-16px -16px 26px 26px;border:1px solid var(--ouro);border-radius:999px 999px 8px 8px;opacity:.7;z-index:-1}
+.arco .nota{position:absolute;left:-64px;bottom:40px;font-size:29px;max-width:9em;transform:rotate(-4deg);background:var(--linho);padding:6px 14px 8px;border-radius:4px}
+.simbolo-flutua{position:absolute;right:-10px;top:-18px;width:88px}
+
+/* o único momento orquestrado: a carta se abre */
+.anim .arco .moldura{animation:arco 1.5s .1s var(--ease) both}
+.anim .saudacao{animation:surge 1s .5s ease both}
+.anim .abertura h1{animation:surge 1.2s .7s ease both}
+.anim .abertura .carta{animation:surge 1.2s 1.1s ease both}
+.anim .abertura .assinatura{animation:escreve 1.6s 1.7s steps(28,end) both}
+.anim .abertura .acoes,.anim .quem{animation:surge 1s 2.3s ease both}
+.anim .arco .nota{animation:escreve 1.4s 2.6s ease both}
+@keyframes arco{from{clip-path:inset(100% 0 0 0 round 999px 999px 10px 10px)}to{clip-path:inset(0 0 0 0 round 999px 999px 10px 10px)}}
+@keyframes surge{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes escreve{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% 0 -20% 0)}}
+
+/* ---------------- FICHA (sintomas) ---------------- */
+.ficha-sec{padding-top:0}
+.ficha-intro{display:grid;grid-template-columns:1fr 1fr;gap:40px 70px;align-items:end;margin-bottom:46px}
+.folha{max-width:1060px;margin:0 auto;border-radius:6px;padding:clamp(34px,4.6vw,64px) clamp(22px,4.6vw,64px) clamp(40px,5vw,64px);
+  box-shadow:0 1px 0 rgba(184,146,90,.25),0 40px 80px -50px rgba(74,47,32,.55)}
+.folha-cab{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:18px;border-bottom:1px solid rgba(184,146,90,.55);margin-bottom:6px}
+.folha-cab h3{font-style:italic;font-size:clamp(24px,2.2vw,30px)}
+.folha-cab .mao{font-size:clamp(24px,2vw,30px)}
+.linhas{position:relative}
+#fio{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#fio .base{fill:none;stroke:rgba(184,146,90,.45);stroke-width:1;stroke-dasharray:2 5}
+#fio .ouro{fill:none;stroke:var(--ouro);stroke-width:2;stroke-linecap:round;transition:stroke-dasharray 1.1s var(--ease)}
+.linha{display:grid;grid-template-columns:58px minmax(0,1fr) minmax(0,350px);grid-template-areas:"m f n";align-items:center;column-gap:18px;width:100%;
+  min-height:76px;padding:12px 0;border-bottom:1px dashed rgba(184,146,90,.42);position:relative}
+.marca{grid-area:m;width:34px;height:34px;justify-self:center;position:relative;z-index:1}
+.marca svg{width:100%;height:100%;overflow:visible}
+.marca .bola{fill:var(--papel);stroke:var(--ouro);stroke-width:1.3}
+.marca .ok{fill:none;stroke:var(--cafe);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:26;stroke-dashoffset:26;transition:stroke-dashoffset .45s ease}
+.linha[aria-pressed=true] .bola{fill:#f3e4c6}
+.linha[aria-pressed=true] .ok{stroke-dashoffset:0}
+.frase{grid-area:f;font-size:clamp(21px,2vw,27px);line-height:1.25;color:var(--suave);transition:color .35s}
+.linha:hover .frase{color:var(--cafe)}
+.linha:hover .bola{fill:#f6ead5}
+.linha[aria-pressed=true] .frase{color:var(--cafe)}
+.anot{grid-area:n;display:grid;grid-template-rows:1fr}
+.anot>span{overflow:hidden}
+.anot i{display:block;font-style:normal;font-family:var(--mao);font-size:32px;line-height:1.1;color:var(--ouro-tx);padding:4px 6px 6px 18px;
+  border-left:1px solid rgba(184,146,90,.5);clip-path:inset(-20% 100% -20% 0);transition:clip-path .9s ease .15s}
+.linha[aria-pressed=true] .anot i{clip-path:inset(-20% 0 -20% 0)}
+
+.raiz{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:18px;align-items:center;padding:26px 0 8px}
+.no{width:58px;height:58px;justify-self:center;position:relative;z-index:1;border-radius:50%;background:var(--papel);display:grid;place-items:center;transition:box-shadow 1s}
+.no svg{width:52px;height:52px}
+.no .luz{opacity:.25;transition:opacity 1s}
+.raiz.viva .no{box-shadow:0 0 0 8px rgba(230,211,179,.35),0 0 40px 6px rgba(230,200,150,.55)}
+.raiz.viva .no .luz{opacity:1}
+.raiz .mao{font-size:30px}
+.raiz-tema{font-size:clamp(20px,1.8vw,24px);color:var(--suave);font-style:italic;margin-top:2px;transition:color .6s}
+.raiz.viva .raiz-tema{color:var(--cafe)}
+
+.leitura{margin:30px 0 0 76px;padding-top:30px;border-top:1px solid rgba(184,146,90,.55);max-width:44em}
+.leitura h3{font-size:clamp(27px,2.8vw,38px)}
+.leitura .ajuda{margin-top:10px;color:var(--suave);max-width:34em}
+.leitura .abre{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s var(--ease)}
+.leitura.viva .abre{grid-template-rows:1fr}
+.leitura .abre>div{overflow:hidden}
+.leitura .texto p{font-size:clamp(19.5px,1.6vw,21.5px);line-height:1.6;margin-top:16px}
+.leitura .assinatura{font-size:62px;margin-top:6px}
+.leitura .acoes{margin-top:18px}
+.leitura .aviso{margin-top:20px;font-size:15px;color:var(--suave)}
+
+/* ---------------- CASOS ---------------- */
+.escuro{background:var(--cafe);color:#d8c5b0}
+.escuro h2,.escuro h3{color:var(--champanhe)}
+.escuro .lede{color:#cdb8a2}
+.casos .intro{max-width:780px;margin-bottom:64px}
+.casos .intro .lede{margin-top:22px}
+.casos .par{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,44px);align-items:start}
+.caso{border-radius:220px 220px 6px 6px;padding:clamp(96px,9vw,120px) clamp(24px,3.4vw,48px) 44px;color:var(--tinta)}
+.caso .quem-e{font-style:italic;color:var(--ouro-tx);font-size:18px;text-align:center}
+.caso h3{color:var(--cafe);text-align:center;font-size:clamp(28px,2.7vw,36px);margin:8px auto 34px;max-width:13em;min-height:2.4em;display:grid;place-items:center}
+.passos{list-style:none;position:relative;padding-left:34px}
+.passos:before{content:"";position:absolute;left:6px;top:12px;bottom:14px;width:1.5px;background:linear-gradient(var(--champanhe),var(--ouro))}
+.passos li{position:relative;padding-bottom:22px}
+.passos li:last-child{padding-bottom:0}
+.passos li:before{content:"";position:absolute;left:-33px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--papel);border:1.5px solid var(--ouro)}
+.passos li:last-child:before{background:var(--ouro)}
+.passos b{display:block;font-weight:400;font-style:italic;color:var(--ouro-tx);font-size:17.5px}
+.passos p{font-size:17.5px;line-height:1.55;margin-top:2px}
+.passos .dito{font-family:var(--mao);font-size:34px;line-height:1.1;color:var(--cafe);margin-top:6px}
+
+/* ---------------- MÉTODO ---------------- */
+.metodo .grade{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,7vw,100px);align-items:center}
+.venn{width:100%;max-width:470px;margin:0 auto;display:block;overflow:visible}
+.venn .c{fill:rgba(184,146,90,0);stroke:var(--ouro);stroke-width:1.2;cursor:pointer;transition:fill .5s}
+.venn .c:hover,.venn .c.on{fill:rgba(184,146,90,.12)}
+.venn .c:focus-visible{outline:none;stroke-width:3}
+.venn text{font-family:var(--serif);font-size:25px;fill:var(--cafe);pointer-events:none}
+.metodo .lede{margin-top:20px}
+.dicas{display:flex;gap:26px;margin-top:30px}
+.dicas button{font-size:21px;color:var(--suave);padding-bottom:4px;border-bottom:1px solid transparent}
+.dicas button[aria-pressed=true]{color:var(--cafe);border-bottom-color:var(--ouro)}
+.dim{min-height:150px;margin-top:22px}
+.dim p{max-width:30em}
+.semanas{margin-top:clamp(80px,9vw,120px)}
+.semanas h3{font-size:clamp(28px,3vw,42px);max-width:19em}
+.trilha{position:relative;margin-top:50px}
+.trilha svg{display:block;width:100%;height:36px}
+.momentos{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:14px}
+.momentos .mao{font-size:28px}
+.momentos h4{font-weight:400;font-size:25px;color:var(--cafe);margin:4px 0 8px;line-height:1.2}
+.momentos p{font-size:17px;color:var(--suave)}
+
+/* ---------------- CONVITE ---------------- */
+.convite .cartao{max-width:900px;margin:0 auto;border-radius:6px;padding:12px}
+.convite .cartao>div{border:1px solid rgba(184,146,90,.6);border-radius:3px;padding:clamp(44px,6vw,80px) clamp(22px,6vw,78px);text-align:center;color:var(--tinta)}
+.convite .mao.top{font-size:34px}
+.convite h2{color:var(--cafe);margin:6px 0 18px}
+.convite .lede{margin:0 auto;color:var(--suave)}
+.convite .cartao h3{color:var(--cafe)}
+.etapas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:left;margin:56px 0 44px;position:relative}
+.etapas:before{content:"";position:absolute;top:21px;left:22px;right:calc((100% - 56px)/3 - 21px);height:1.5px;background:linear-gradient(90deg,var(--ouro),var(--champanhe))}
+.etapas li{position:relative}
+.etapas .n{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--papel);border:1.5px solid var(--ouro);font-style:italic;color:var(--ouro-tx);font-size:19px;position:relative}
+.etapas h3{font-size:25px;margin:16px 0 6px}
+.etapas p{font-size:16.5px;color:var(--suave)}
+.bonus{max-width:32em;margin:0 auto 40px;font-size:19.5px;font-style:italic;color:var(--cafe)}
+.bonus .mao{display:block;font-style:normal;font-size:30px;margin-bottom:2px}
+.valor{display:flex;justify-content:center;align-items:baseline;gap:18px;margin-bottom:26px}
+.valor s{color:var(--suave);font-size:19px}
+.valor b{font-weight:300;font-size:clamp(58px,6vw,76px);color:var(--cafe);line-height:1;letter-spacing:-.02em}
+.garantia{max-width:31em;margin:26px auto 0;font-size:16px;color:var(--suave)}
+
+/* ---------------- CAMINHOS ---------------- */
+.caminhos .intro{max-width:760px}
+.caminhos .lede{margin:22px 0 64px}
+.arcos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,34px);align-items:end}
+.arcos article{border:1px solid rgba(184,146,90,.7);border-radius:50% 50% 6px 6px / 170px 170px 6px 6px;padding:120px 30px 40px;text-align:center;position:relative}
+.arcos .q{font-style:italic;color:var(--ouro-tx);font-size:18px;margin-top:8px}
+.arcos p{margin-top:16px;font-size:17px;color:var(--suave)}
+.arcos .dest{background:var(--cafe);border-color:var(--cafe);padding-top:150px}
+.arcos .dest h3{color:var(--champanhe)}
+.arcos .dest .q{color:var(--champanhe)}
+.arcos .dest p{color:#d1bda7}
+.arcos .dest .mao{position:absolute;top:70px;left:0;right:0;font-size:30px;color:var(--champanhe)}
+
+/* ---------------- VOZES ---------------- */
+.vozes{background:var(--rosa)}
+.vozes .grade{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:start}
+.vozes h2{font-size:clamp(36px,4.2vw,56px)}
+.vozes .lede{margin-top:18px}
+.citacao{position:relative;min-height:300px}
+.citacao blockquote{font-size:clamp(25px,2.6vw,34px);line-height:1.32;color:var(--cafe);font-weight:300;transition:opacity .4s}
+.citacao cite{display:block;margin-top:20px;font-style:normal;font-size:16px;color:var(--suave)}
+.setas{display:flex;gap:12px;margin-top:26px}
+.setas button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;color:var(--cafe)}
+.setas button:hover{background:var(--papel)}
+.setas svg{width:18px;height:18px}
+.prints{display:flex;gap:22px;overflow-x:auto;padding:64px 32px 20px;scroll-snap-type:x mandatory;max-width:1160px;margin:0 auto;scrollbar-width:thin;scrollbar-color:var(--ouro) transparent}
+.prints figure{flex:none;scroll-snap-align:center;background:var(--papel);padding:10px 10px 0;border-radius:4px;box-shadow:0 24px 40px -30px rgba(74,47,32,.6)}
+.prints img{height:290px;width:auto;max-width:none;border-radius:2px}
+.prints figcaption{font-family:var(--mao);color:var(--ouro-tx);font-size:22px;text-align:center;padding:4px 0 6px}
+
+/* ---------------- SOBRE ---------------- */
+.sobre .grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,7vw,100px);align-items:start}
+.sobre .arco{position:sticky;top:40px}
+.sobre .arco img{object-position:50% 0;transform:scale(1.28);transform-origin:50% 8%}
+.sobre .arco .moldura{aspect-ratio:4/4.7}
+.sobre h2{margin-bottom:24px}
+.sobre p+p{margin-top:16px}
+.sobre .assinatura{font-size:clamp(60px,5.6vw,80px);margin-top:14px}
+.formacoes{list-style:none;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;font-size:17px}
+.formacoes li{padding:10px 0;border-bottom:1px solid rgba(184,146,90,.4)}
+.video{margin-top:34px;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:16/9;background:var(--cafe)}
+.video button{position:absolute;inset:0;width:100%;display:block}
+.video img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s}
+.video button:hover img{opacity:.95}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.video-legenda{margin-top:10px;font-family:var(--mao);font-size:28px;color:var(--ouro-tx)}
+.video .play i{width:64px;height:64px;border-radius:50%;background:rgba(43,26,18,.8);display:grid;place-items:center;border:1px solid var(--champanhe)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.palco{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.palco img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:4px}
+
+/* ---------------- PERGUNTAS ---------------- */
+.perguntas .w{max-width:860px}
+.perguntas h2{font-size:clamp(36px,4.2vw,54px);margin-bottom:34px}
+details{border-top:1px solid rgba(184,146,90,.5)}
+details:last-of-type{border-bottom:1px solid rgba(184,146,90,.5)}
+summary{list-style:none;cursor:pointer;padding:24px 0;font-size:clamp(21px,2vw,25px);color:var(--cafe);display:flex;justify-content:space-between;align-items:center;gap:24px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:18px;height:18px;flex:none;transition:transform .4s;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M9 2v14M2 9h14' stroke='%23b8925a' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 0 26px;color:var(--suave);max-width:38em}
+
+/* ---------------- P.S. ---------------- */
+.ps{text-align:center}
+.ps .mao{font-size:clamp(56px,6vw,80px);color:var(--ouro)}
+.ps h2{max-width:13em;margin:6px auto 40px}
+.ps .ou{margin-top:24px;font-size:16.5px;color:#bba48f}
+footer{background:#21140d;color:#a08b78;font-size:15px;padding:46px 32px 90px;text-align:center}
+footer img{width:150px;margin:0 auto 20px;opacity:.85}
+footer a{color:var(--champanhe);text-decoration:none}
+footer p+p{margin-top:8px}
+.whats{position:fixed;right:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--cafe);border:1px solid rgba(184,146,90,.7);box-shadow:0 14px 30px -12px rgba(43,26,18,.6)}
+.whats svg{width:24px;height:24px;fill:var(--champanhe)}
+
+/* ---------------- CELULAR ---------------- */
+@media (max-width:980px){
+  .abertura .grade,.ficha-intro,.metodo .grade,.vozes .grade,.sobre .grade{grid-template-columns:1fr}
+  .casos .par{grid-template-columns:1fr}
+  .arcos{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+  .sobre .arco{position:relative;top:0}
+}
+@media (max-width:720px){
+  body{font-size:17.5px}
+  .w{padding:0 20px}
+  .topo img{width:150px}
+  .abertura{padding-top:26px}
+  .abertura .grade{gap:20px}
+  .abertura .arco{order:-1;width:min(76%,300px);margin:6px auto 34px}
+  .arco .nota{left:auto;right:-38px;bottom:-16px;font-size:25px;max-width:7.4em}
+  .simbolo-flutua{width:64px;right:auto;left:-20px;top:-14px}
+  .acoes{flex-direction:column;align-items:stretch;gap:16px}
+  .acoes .traco{align-self:center}
+  .folha{margin:0 -8px;padding:28px 16px 34px}
+  .folha-cab{flex-direction:column;gap:2px}
+  .linha{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"m f" ". n";column-gap:12px;min-height:64px;padding:12px 0}
+  .marca{width:30px;height:30px}
+  .anot{grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+  .linha[aria-pressed=true] .anot{grid-template-rows:1fr}
+  .anot i{font-size:29px;padding:6px 0 2px 12px;margin-top:4px}
+  .raiz{grid-template-columns:40px minmax(0,1fr);column-gap:12px}
+  .no{width:44px;height:44px;justify-self:start;margin-left:-2px}
+  .no svg{width:40px;height:40px}
+  .leitura{margin-left:0}
+  .leitura .acoes .btn{width:100%}
+  .caso{border-radius:170px 170px 6px 6px;padding-top:84px}
+  .etapas{grid-template-columns:1fr;gap:26px;padding-left:0}
+  .etapas:before{top:22px;bottom:30px;left:21px;right:auto;width:1.5px;height:auto;background:linear-gradient(var(--ouro),var(--champanhe))}
+  .etapas li{display:grid;grid-template-columns:43px 1fr;column-gap:18px}
+  .etapas h3{margin:6px 0 4px;grid-column:2}
+  .etapas p{grid-column:2}
+  .etapas .n{grid-row:1/3}
+  .convite .cartao{padding:8px;margin:0 -8px}
+  .convite .btn{width:100%}
+  .momentos{grid-template-columns:1fr;gap:28px;margin-top:34px}
+  .btn{padding:15px 16px 16px;font-size:16.5px}
+  .convite .cartao>div{padding-left:18px;padding-right:18px}
+  .arcos article{padding-top:96px;border-radius:50% 50% 6px 6px / 140px 140px 6px 6px}
+  .arcos .dest{padding-top:124px}
+  .arcos .dest .mao{top:58px}
+  .sobre .arco{width:min(88%,330px)}
+  .trilha{display:none}
+  .formacoes{grid-template-columns:1fr}
+  .palco{grid-template-columns:repeat(2,1fr)}
+  .prints{padding:48px 20px 16px}
+  .prints img{height:250px}
+  .citacao{min-height:0}
+  .ps .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="brilho"><stop offset="0" stop-color="#fffaf0"/><stop offset=".4" stop-color="#f0dcb4" stop-opacity=".95"/><stop offset="1" stop-color="#b8925a" stop-opacity="0"/></radialGradient>
+    <symbol id="tri" viewBox="0 0 100 100">
+      <circle class="luz" cx="50" cy="55" r="20" fill="url(#brilho)"/>
+      <g fill="none" stroke="#b8925a" stroke-width="2.2">
+        <circle cx="50" cy="38" r="22"/><circle cx="36" cy="62" r="22"/><circle cx="64" cy="62" r="22"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ABERTURA -->
+<header class="abertura grao" id="topo">
+  <div class="w topo">
+    <img src="https://raquelpadilha.com.br/wp-content/uploads/2025/09/Raquel-Padilha_Logotipo-Horizontal-01-scaled-e1762722769667-1024x290.png" alt="Raquel Padilha, psicanalista e terapeuta integrativa" width="1024" height="290">
+    <a class="traco" href="https://wa.me/5521982622260?text=Ol%C3%A1%20Raquel%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Sess%C3%A3o%20de%20Clareza%203D" target="_blank" rel="noopener">Falar comigo</a>
+  </div>
+  <div class="w grade" style="margin-top:clamp(36px,5vw,64px)">
+    <div>
+      <p class="mao saudacao">Para você, que chegou até aqui,</p>
+      <h1>Nada acontece<br> do nada.</h1>
+      <p class="carta">Se o coração dispara sem motivo, se você dorme e acorda cansada, se carrega tudo sozinha, quero te dizer uma coisa: isso tem uma origem. Eu investigo essa origem com você, para que você volte a dormir, a respirar e a ser quem é.</p>
+      <span class="assinatura" aria-label="Raquel">Raquel</span>
+      <div class="acoes">
+        <a class="btn" href="#convite">Agendar a Sessão de Clareza 3D</a>
+        <a class="traco" href="#ficha">Antes, preencha a sua ficha</a>
+      </div>
+      <p class="quem">Psicanalista integrativa e criadora do Método 3D. Mais de mil atendimentos online, no Brasil e em Portugal.</p>
+    </div>
+    <figure class="arco">
+      <div class="moldura"><img src="https://raquelpadilha.com.br/wp-content/uploads/2025/09/ANARAQUELPADILHA2-scaled.jpg" alt="Raquel Padilha, de branco, sentada numa cadeira de palhinha" width="400" height="550"></div>
+      <svg class="simbolo-flutua" aria-hidden="true"><use href="#tri"/></svg>
+      <figcaption class="mao nota">há mais de 8 anos ouvindo histórias como a sua</figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- FICHA DE ESCUTA -->
+<section class="sec ficha-sec" id="ficha">
+  <div class="w">
+    <div class="ficha-intro">
+      <h2>O que você sente hoje?</h2>
+      <p class="lede">Toque nas frases que parecem suas. Enquanto você marca, eu vou anotando na margem, do jeito que faço numa primeira conversa.</p>
+    </div>
+    <div class="folha papel">
+      <div class="folha-cab">
+        <h3>Ficha de escuta</h3>
+        <span class="mao">marque quantas quiser</span>
+      </div>
+      <div class="linhas" id="linhas">
+        <svg id="fio" aria-hidden="true"><path class="base" id="fio-base"/><path class="ouro" id="fio-ouro"/></svg>
+        <div id="lista" role="group" aria-label="Frases que você sente"></div>
+        <div class="raiz" id="raiz">
+          <div class="no"><svg aria-hidden="true"><use href="#tri"/></svg></div>
+          <div>
+            <p class="mao">a raiz</p>
+            <p class="raiz-tema" id="raiz-tema">aparece quando duas frases se encontram</p>
+          </div>
+        </div>
+      </div>
+      <div class="leitura" id="leitura" aria-live="polite">
+        <h3 id="r-titulo">Escolha pelo menos duas frases.</h3>
+        <p class="ajuda" id="r-ajuda">Cada frase que você marcar desce pelo fio até a raiz. Quando houver duas, eu escrevo aqui o que costumo ver por trás delas.</p>
+        <div class="abre"><div>
+          <div class="texto" id="r-texto"></div>
+          <span class="assinatura" aria-hidden="true">Raquel</span>
+          <div class="acoes">
+            <a class="btn" href="#convite">Investigar isso comigo</a>
+            <a class="traco" id="r-whats" href="https://wa.me/5521982622260" target="_blank" rel="noopener">Enviar minha leitura para a Raquel</a>
+          </div>
+        </div></div>
+        <p class="aviso">Esta leitura é um convite à reflexão, não um diagnóstico.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASOS -->
+<section class="sec escuro casos grao">
+  <div class="w">
+    <div class="intro">
+      <h2>Dois casos que eu investiguei</h2>
+      <p class="lede">Antes da psicanálise, passei 15 anos investigando acidentes de trabalho. Hoje investigo outra coisa: o que existe por trás de um sintoma. Os nomes ficam em sigilo.</p>
+    </div>
+    <div class="par">
+      <article class="caso papel">
+        <p class="quem-e">A empresária</p>
+        <h3>“Se não for eu, ninguém faz.”</h3>
+        <ol class="passos">
+          <li><b>O sintoma</b><p>Casada, três filhos pequenos. Exausta e sem alegria, sem vontade de ir à academia ou de viajar, que eram o que ela mais amava.</p></li>
+          <li><b>A pista</b><p>Uma frase que ela repetia:</p><p class="dito">“Eu só quero alguém ombro a ombro.”</p></li>
+          <li><b>A raiz</b><p>Desde criança teve de se virar sozinha. Virou mãe do próprio pai. Acreditava que, se largasse, todos caíam, e nunca teve coragem de testar.</p></li>
+          <li><b>Depois</b><p>Voltou a viajar, a estar com os filhos, aprendeu a dizer não. E descobriu: ninguém caiu. Pela primeira vez, permitiu-se ser cuidada.</p></li>
+        </ol>
+      </article>
+      <article class="caso papel">
+        <p class="quem-e">O viajante</p>
+        <h3>O pânico não era do avião.</h3>
+        <ol class="passos">
+          <li><b>O sintoma</b><p>Sempre amou viajar. De repente, só de pensar no avião entrava em crise. Noites sem dormir, medo de morrer durante o sono, remédio pela primeira vez na vida.</p></li>
+          <li><b>A pista</b><p>Ao descrever a crise, ele não disse “apertado”. Disse:</p><p class="dito">“Pequeno.”</p></li>
+          <li><b>A raiz</b><p>Era assim que se sentia perto do pai. Entrar no avião era, no inconsciente, voltar para o lugar onde ele não tinha voz. O pânico era do reencontro.</p></li>
+          <li><b>Depois</b><p>Na terceira viagem, viajou feliz e dormiu. As crises acabaram e, com o acompanhamento do médico, deixou a medicação. “Me sinto como uma criança.”</p></li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO 3D -->
+<section class="sec metodo">
+  <div class="w">
+    <div class="grade">
+      <svg class="venn" viewBox="0 0 440 430" role="group" aria-label="Método 3D: mente, corpo e saúde">
+        <defs><radialGradient id="luz3"><stop offset="0" stop-color="#fffaf0"/><stop offset=".45" stop-color="#ecd6ac" stop-opacity=".9"/><stop offset="1" stop-color="#b8925a" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="220" cy="226" r="70" fill="url(#luz3)"/>
+        <circle class="c" data-d="mente" cx="220" cy="150" r="116" tabindex="0" role="button" aria-label="Mente"/>
+        <circle class="c" data-d="corpo" cx="153" cy="266" r="116" tabindex="0" role="button" aria-label="Corpo"/>
+        <circle class="c" data-d="saude" cx="287" cy="266" r="116" tabindex="0" role="button" aria-label="Saúde"/>
+        <text x="220" y="100" text-anchor="middle">Mente</text>
+        <text x="112" y="322" text-anchor="middle">Corpo</text>
+        <text x="328" y="322" text-anchor="middle">Saúde</text>
+        <text x="220" y="234" text-anchor="middle" font-style="italic" font-size="24">3D</text>
+      </svg>
+      <div>
+        <h2>Método 3D</h2>
+        <p class="lede">O sintoma aparece no corpo, ganha força na mente e cobra da saúde. Por isso eu não olho para uma parte só.</p>
+        <div class="dicas" role="group" aria-label="Escolha uma dimensão">
+          <button aria-pressed="true" data-d="mente">Mente</button><button aria-pressed="false" data-d="corpo">Corpo</button><button aria-pressed="false" data-d="saude">Saúde</button>
+        </div>
+        <div class="dim" id="dim" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="semanas">
+      <h3>Um processo com começo, meio e fim. Em 12 semanas, você sabe onde está e para onde vai.</h3>
+      <div class="trilha" aria-hidden="true">
+        <svg viewBox="0 0 1000 36" preserveAspectRatio="none">
+          <path d="M4 20 C120 10 220 28 340 18 S600 12 700 20 S900 26 996 16" fill="none" stroke="#b8925a" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
+      <div class="momentos">
+        <div><p class="mao">primeiro momento</p><h4>Investigar e compreender</h4><p>A sua história, as sensações e os padrões ligados ao que você sente. Juntas, definimos o foco do trabalho.</p></div>
+        <div><p class="mao">segundo momento</p><h4>Aprofundar e trabalhar</h4><p>Desfazemos os padrões e os pesos que não são seus. Entre os encontros, áudios feitos para você continuam o trabalho.</p></div>
+        <div><p class="mao">terceiro momento</p><h4>Consolidar e seguir</h4><p>Olhamos o que mudou e firmamos as novas respostas na sua vida.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONVITE -->
+<section class="sec escuro convite grao" id="convite">
+  <div class="w">
+    <div class="cartao papel"><div>
+      <p class="mao top">o primeiro passo</p>
+      <h2>Sessão de Clareza 3D</h2>
+      <p class="lede">Um encontro individual e online, de até 90 minutos. Você não sai achando. Sai sabendo de onde vem o que sente e qual é o caminho.</p>
+      <ol class="etapas">
+        <li><span class="n">1</span><h3>Investigar</h3><p>Percorremos a sua história para encontrar onde o ciclo começou.</p></li>
+        <li><span class="n">2</span><h3>Conectar</h3><p>Ligamos o sintoma de hoje à origem: padrões, lealdades invisíveis, o lugar que você ocupa na família.</p></li>
+        <li><span class="n">3</span><h3>Mapa de Clareza 3D</h3><p>Você recebe o mapa do que está acontecendo e o caminho indicado para o seu caso.</p></li>
+      </ol>
+      <p class="bonus"><span class="mao">e um presente</span>Depois da sessão, eu analiso tudo o que vimos e gravo um áudio terapêutico feito só para você.</p>
+      <div class="valor"><s>de R$ 297</s><b>R$ 197</b></div>
+      <a class="btn" href="https://pay.kiwify.com.br/j5IQlOO">Agendar a Sessão de Clareza 3D</a>
+      <p class="garantia">Se nos primeiros 30 minutos você sentir que a minha abordagem não é para você, encerramos e eu devolvo 100% do valor. Atendo poucas sessões por semana.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- CAMINHOS -->
+<section class="sec caminhos">
+  <div class="w">
+    <div class="intro">
+      <h2>Depois da clareza, o caminho certo para você.</h2>
+      <p class="lede">Não trabalho com sessões soltas. Ao fim da Sessão de Clareza, indico o acompanhamento para o seu caso.</p>
+    </div>
+    <div class="arcos">
+      <article><h3>3D Alívio</h3><p class="q">4 sessões, 1 mês</p><p>Aprofundar o que a Sessão de Clareza revelou e aliviar o que mais pesa agora.</p></article>
+      <article class="dest"><span class="mao">o mais escolhido</span><h3>3D Transformação</h3><p class="q">12 sessões, 12 semanas</p><p>O Método 3D completo: ir à raiz, desfazer os nós e reconstruir uma vida mais leve.</p></article>
+      <article><h3>3D Completo</h3><p class="q">16 sessões</p><p>A transformação com um mês a mais para consolidar e firmar as mudanças.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- VOZES -->
+<section class="sec vozes grao">
+  <div class="w grade">
+    <div>
+      <h2>O que ficou em quem passou por aqui</h2>
+      <p class="lede">Avaliações deixadas no Google e mensagens que recebo depois das sessões.</p>
+    </div>
+    <div class="citacao">
+      <blockquote id="voz"></blockquote>
+      <cite id="autor"></cite>
+      <div class="setas">
+        <button id="ant" aria-label="Depoimento anterior"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M11 3 5 9l6 6"/></svg></button>
+        <button id="prox" aria-label="Próximo depoimento"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="m7 3 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="prints" tabindex="0" aria-label="Mensagens de pacientes no WhatsApp">
+    <figure><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/11/IMG_5559.jpg" alt="Mensagem de paciente depois da sessão"><figcaption>depois da sessão</figcaption></figure>
+    <figure><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/11/IMG_5561.jpg" alt="Mensagem de paciente depois da sessão"><figcaption>depois da sessão</figcaption></figure>
+    <figure><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/11/IMG_5554.jpg" alt="Mensagem de paciente depois da sessão"><figcaption>depois da sessão</figcaption></figure>
+    <figure><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/11/IMG_5562.jpg" alt="Mensagem de paciente depois da sessão"><figcaption>depois da sessão</figcaption></figure>
+    <figure><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/11/IMG_5569.jpg" alt="Mensagem de paciente depois da sessão"><figcaption>depois da sessão</figcaption></figure>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sec sobre">
+  <div class="w grade">
+    <figure class="arco">
+      <div class="moldura"><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/09/ANARAQUELPADILHA2-scaled.jpg" alt="Retrato de Raquel Padilha" width="400" height="550"></div>
+    </figure>
+    <div>
+      <h2>A investigadora</h2>
+      <p>Por 15 anos trabalhei com engenharia e segurança do trabalho. O meu ofício era descobrir por que um acidente aconteceu, e aprendi que sempre existe uma causa que ninguém olhou.</p>
+      <p>Levei esse olhar para a clínica. Sou psicanalista integrativa e, há mais de 8 anos, acompanho mulheres em ansiedade, pânico e exaustão. Criei o Método 3D para ir à raiz com começo, meio e fim.</p>
+      <ul class="formacoes" aria-label="Formações">
+        <li>Neurociência aplicada</li><li>Reprogramação neurolinguística</li><li>Hipnose clínica</li><li>Constelação familiar</li>
+      </ul>
+      <span class="assinatura" aria-label="Raquel">Raquel</span>
+      <div class="video" id="video">
+        <button id="play" aria-label="Assistir ao vídeo da Raquel">
+          <img loading="lazy" src="https://i.ytimg.com/vi/R2xSSZwNOSA/maxresdefault.jpg" alt="">
+          <span class="play"><i><svg width="18" height="18" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#e6d3b3"/></svg></i></span>
+        </button>
+      </div>
+      <p class="video-legenda">me ouça falar um pouco</p>
+      <div class="palco">
+        <img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/elementor/thumbs/1-regv8r9y0vyh9dlpxjimrgmwabkkcplew77cfnfh54.jpg" alt="Raquel em evento">
+        <img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/elementor/thumbs/2-regv994vmqmxdyvs198jku4nkn4jeykbanlkjwozuw.jpg" alt="Raquel em palestra">
+        <img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/elementor/thumbs/4-regv9bye78qscsroksgfabf1csqn21vib1k0zqktc8.jpg" alt="Raquel diante do público">
+        <img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/elementor/thumbs/5-regv9cw8e2s2oeqbfav1ut6hy6m09qz8n67ih0jf60.jpg" alt="Raquel como palestrante">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="sec perguntas" style="padding-top:0">
+  <div class="w">
+    <h2>Antes de agendar</h2>
+    <details><summary>Como é o atendimento?</summary><p>Por videochamada, individual, em plataforma segura e com sigilo absoluto. Você só precisa de internet estável e de um lugar reservado.</p></details>
+    <details><summary>Tomo remédio para ansiedade. Posso fazer?</summary><p>Pode. O meu trabalho complementa o seu tratamento médico e nunca o substitui. Qualquer mudança no remédio é decidida com o seu médico.</p></details>
+    <details><summary>Serve para quem tem crises de pânico?</summary><p>Serve. Investigamos o que está por trás das crises e o que mantém o seu corpo em alerta.</p></details>
+    <details><summary>Já faço terapia. Faz sentido para mim?</summary><p>Muitas mulheres chegam justamente porque sentem que o processo parou. A Sessão de Clareza mostra o padrão que trava a sua vida hoje e pode somar à terapia que você já faz.</p></details>
+    <details><summary>E se eu não me adaptar?</summary><p>Nos primeiros 30 minutos, se sentir que não é para você, é só me dizer. Encerramos e devolvo o valor inteiro.</p></details>
+  </div>
+</section>
+
+<!-- P.S. -->
+<section class="sec escuro ps grao">
+  <div class="w">
+    <p class="mao">P.S.</p>
+    <h2>Você não precisa continuar no modo sobrevivência.</h2>
+    <a class="btn claro" href="https://pay.kiwify.com.br/j5IQlOO">Agendar a Sessão de Clareza 3D</a>
+    <p class="ou">Prefere conversar antes? <a class="traco claro" href="https://wa.me/5521982622260?text=Ol%C3%A1%20Raquel%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Sess%C3%A3o%20de%20Clareza%203D" target="_blank" rel="noopener">Fale comigo no WhatsApp</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>Raquel Padilha, psicanalista integrativa. Atendimento online para o Brasil, Portugal e países de língua portuguesa.</p>
+  <p><a href="https://www.instagram.com/raquelpadilhapsicanalista/" target="_blank" rel="noopener">@raquelpadilhapsicanalista</a></p>
+  <p style="font-size:13.5px;margin-top:14px">Este trabalho não substitui acompanhamento médico ou psiquiátrico.</p>
+</footer>
+
+<a class="whats" href="https://wa.me/5521982622260?text=Ol%C3%A1%20Raquel%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Sess%C3%A3o%20de%20Clareza%203D" target="_blank" rel="noopener" aria-label="Falar com a Raquel no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>
+</a>
+
+<script>
+document.documentElement.classList.add('anim');
+
+/* ---------- Ficha de escuta ---------- */
+const FRASES=[
+  {t:'O coração dispara do nada',k:['corpo','medo'],n:'o corpo fala primeiro'},
+  {t:'Durmo e acordo cansada',k:['corpo'],n:'um descanso que não descansa'},
+  {t:'Se eu não fizer, ninguém faz',k:['peso'],n:'quem te ensinou isso?'},
+  {t:'Não consigo pedir ajuda',k:['peso'],n:'aprendeu cedo a se virar'},
+  {t:'Tenho medo de ter outra crise',k:['medo'],n:'o medo do próprio medo'},
+  {t:'Não me reconheço mais',k:['identidade'],n:'onde você ficou?'},
+  {t:'Cuido de todos, menos de mim',k:['identidade','peso'],n:'e quem cuida de você?'},
+  {t:'Já tentei de tudo e nada muda',k:['raiz'],n:'ainda não chegamos à origem'}
+];
+const TEXTOS={
+  peso:'Talvez não seja cansaço. Talvez seja um lugar que você assumiu muito cedo: o de quem segura tudo para nada cair. Esse peso tem uma origem, e quase nunca é só seu.',
+  corpo:'O seu corpo está falando antes da sua mente. Palpitação, aperto, noites mal dormidas: cada sensação tem um significado, e costuma apontar para uma memória.',
+  medo:'Quando o medo passa a ser da próxima crise, o corpo vive em alerta. O que desliga esse alarme é entender o que a crise representa para você.',
+  identidade:'Você se adaptou tanto ao que os outros precisam que perdeu o contato com o que você quer. Isso tem começo, e tem volta.',
+  raiz:'Se nada mudou até agora, provavelmente ainda não chegamos à origem. Tratar o sintoma alivia. Encontrar a raiz transforma.'
+};
+const TEMA={peso:'um peso que talvez não seja seu',corpo:'um corpo que fala antes da mente',medo:'um alarme que não desliga',identidade:'você longe de você',raiz:'uma origem que ninguém olhou'};
+const CIRC='<svg viewBox="0 0 34 34"><path class="bola" d="M17 3.2c7.6-.3 13.6 5.4 13.6 13.3 0 7.8-6 14-13.7 14C9.4 30.5 3.4 24.6 3.4 17 3.3 9.6 9 3.6 16.2 3.4"/><path class="ok" d="M10.5 17.5l4.5 4.6 9-10.4"/></svg>';
+const lista=document.getElementById('lista'),linhas=document.getElementById('linhas'),raiz=document.getElementById('raiz');
+const base=document.getElementById('fio-base'),ouro=document.getElementById('fio-ouro');
+const escolhidas=new Set();
+FRASES.forEach((f,i)=>{
+  const b=document.createElement('button');
+  b.className='linha';b.type='button';b.setAttribute('aria-pressed','false');
+  b.innerHTML='<span class="marca" aria-hidden="true">'+CIRC+'</span><span class="frase">'+f.t+'</span><span class="anot" aria-hidden="true"><span><i>'+f.n+'</i></span></span>';
+  b.addEventListener('click',()=>{escolhidas.has(i)?escolhidas.delete(i):escolhidas.add(i);b.setAttribute('aria-pressed',escolhidas.has(i));responde();acompanha();});
+  lista.appendChild(b);f.el=b;
+});
+let marcos=[],total=0;
+function centro(el){const r=linhas.getBoundingClientRect(),e=el.getBoundingClientRect();return [e.left+e.width/2-r.left,e.top+e.height/2-r.top];}
+function desenhaFio(){
+  const pts=FRASES.map(f=>centro(f.el.querySelector('.marca')));
+  pts.push(centro(raiz.querySelector('.no')));
+  const p0=[pts[0][0],pts[0][1]-30];
+  let d='M'+p0[0]+' '+p0[1];const prefixos=[];let prev=p0;
+  pts.forEach((p,i)=>{const dy=p[1]-prev[1],w=(i%2?5:-5);
+    d+=' C'+(prev[0]+w)+' '+(prev[1]+dy*.4)+' '+(p[0]-w)+' '+(p[1]-dy*.4)+' '+p[0]+' '+p[1];prefixos.push(d);prev=p;});
+  base.setAttribute('d',d);
+  const tmp=document.createElementNS('http://www.w3.org/2000/svg','path');document.getElementById('fio').appendChild(tmp);
+  marcos=prefixos.map(s=>{tmp.setAttribute('d',s);return tmp.getTotalLength();});tmp.remove();
+  ouro.setAttribute('d',d);total=marcos[marcos.length-1];pintaFio();
+}
+function pintaFio(){
+  const idx=[...escolhidas].sort((a,b)=>a-b)[0];
+  const s=idx===undefined?total:marcos[idx];
+  ouro.style.strokeDasharray='0 '+s+' '+(total-s)+' '+(total+10);
+}
+let ate=0;
+function acompanha(){ate=performance.now()+950;(function loop(){desenhaFio();if(performance.now()<ate)requestAnimationFrame(loop);})();}
+function responde(){
+  const lei=document.getElementById('leitura'),tt=document.getElementById('r-titulo'),aj=document.getElementById('r-ajuda'),tx=document.getElementById('r-texto'),tema=document.getElementById('raiz-tema');
+  if(escolhidas.size<2){
+    lei.classList.remove('viva');raiz.classList.remove('viva');aj.hidden=false;
+    tt.textContent=escolhidas.size?'Mais uma. Qual outra frase é sua?':'Escolha pelo menos duas frases.';
+    tema.textContent='aparece quando duas frases se encontram';return;
+  }
+  const cont={};[...escolhidas].forEach(i=>FRASES[i].k.forEach(k=>cont[k]=(cont[k]||0)+1));
+  const temas=Object.keys(cont).sort((a,b)=>cont[b]-cont[a]).slice(0,2);
+  tema.textContent=temas.map(t=>TEMA[t]).join(' e ');
+  tt.textContent='Há um fio ligando o que você sente.';aj.hidden=true;
+  tx.innerHTML=temas.map(t=>'<p>'+TEXTOS[t]+'</p>').join('')+'<p>É exatamente isso que eu investigo na Sessão de Clareza 3D.</p>';
+  const l=[...escolhidas].sort((a,b)=>a-b).map(i=>'• '+FRASES[i].t).join('\n');
+  document.getElementById('r-whats').href='https://wa.me/5521982622260?text='+encodeURIComponent('Olá Raquel, fiz a leitura no seu site. Me identifiquei com:\n'+l+'\nQuero entender a raiz disso.');
+  lei.classList.add('viva');raiz.classList.add('viva');
+}
+addEventListener('resize',desenhaFio);document.fonts.ready.then(desenhaFio);desenhaFio();
+
+/* ---------- Método 3D ---------- */
+const DIM={
+  mente:'Os pensamentos que se repetem, a cobrança, o medo do que vem. Aqui entram a psicanálise e a reprogramação neurolinguística para entender e mudar o padrão.',
+  corpo:'O corpo sente primeiro. Com hipnose e consciência corporal, damos nome às sensações e ao que elas guardam. Sem nome, o sentimento fica guardado e age.',
+  saude:'O sono, a energia, a vontade de viver. Com a constelação familiar, olhamos o lugar que você ocupa na família e devolvemos os pesos que não são seus.'
+};
+function dim(d){
+  document.getElementById('dim').innerHTML='<p>'+DIM[d]+'</p>';
+  document.querySelectorAll('.dicas button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===d));
+  document.querySelectorAll('.venn .c').forEach(c=>c.classList.toggle('on',c.dataset.d===d));
+}
+document.querySelectorAll('[data-d]').forEach(el=>{el.addEventListener('click',()=>dim(el.dataset.d));
+  if(el.tagName!=='BUTTON')el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();dim(el.dataset.d)}})});
+dim('mente');
+
+/* ---------- Vozes ---------- */
+const VOZES=[
+  ['Conseguiu tocar em pontos profundos de forma leve, respeitosa e transformadora. Aconteceu em mim aquilo que só posso descrever como um verdadeiro milagre.','Ana, avaliação no Google'],
+  ['Ela me ajudou a ressignificar dores antigas. Me tornei uma mulher mais consciente, fortalecida e preparada para viver com autenticidade.','Franciele, avaliação no Google'],
+  ['Sempre fui descrente de terapias. Até que a Raquel me mostrou o quanto o trabalho de uma boa profissional faz diferença.','Ci, avaliação no Google'],
+  ['Me ajudou a me reconectar com o meu íntimo, com sonhos e desejos que estavam adormecidos há muito tempo.','Tania, avaliação no Google'],
+  ['A melhor terapeuta que já tive. Me conduziu a um conhecimento de mim que eu jamais teria sem ela.','Alessandra, avaliação no Google']
+];
+let v=0;const q=document.getElementById('voz'),au=document.getElementById('autor');
+function voz(n,anima){v=(n+VOZES.length)%VOZES.length;const troca=()=>{q.textContent='“'+VOZES[v][0]+'”';au.textContent=VOZES[v][1];q.style.opacity=1;};
+  if(!anima)return troca();q.style.opacity=0;setTimeout(troca,300);}
+document.getElementById('ant').onclick=()=>voz(v-1,1);document.getElementById('prox').onclick=()=>voz(v+1,1);voz(0);
+
+/* ---------- Vídeo só ao clicar ---------- */
+document.getElementById('play').addEventListener('click',()=>{
+  document.getElementById('video').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/R2xSSZwNOSA?autoplay=1&rel=0" title="Vídeo da Raquel Padilha" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+});
+</script>
+</body>
+</html>
