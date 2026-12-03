@@ -6,21 +6,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raquel Padilha, psicanalista</title>
 <meta name="description" content="Você não era assim. A psicanalista Raquel Padilha investiga com você os fios da sua história, da sua mente, do seu corpo e da sua saúde na Sessão de Clareza 3D.">
-<meta name="theme-color" content="#170e09">
+<meta name="theme-color" content="#4e3828">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 @property --luz{syntax:'<percentage>';inherits:false;initial-value:0%}
 :root{
-  --noite:#170e09;--cafe:#2b1a12;--conhaque:#3a2519;
+  --noite:#4e3828;--cafe:#5c4331;--conhaque:#6b4f39;
   --ouro:#b8925a;--ouro-vivo:#d6b37c;--champanhe:#e6d3b3;--linho:#efe4de;
-  --texto:#d3c1ad;--apagado:#a38c79;--fio:rgba(184,146,90,.28);
+  --texto:#eadbc6;--apagado:#cdb69c;--fio:rgba(184,146,90,.28);
   --serif:'Newsreader',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
   --mx:clamp(20px,5vw,72px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--noite)}
+main{background:linear-gradient(115deg,rgba(214,179,124,.10),transparent 35%,rgba(214,179,124,.08) 65%,transparent),var(--noite)}
 body{background:var(--noite);color:var(--texto);font-family:var(--serif);font-size:21px;line-height:1.65;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
 body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;mix-blend-mode:screen;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
@@ -43,7 +44,7 @@ em,i{font-style:italic}
 main{position:relative}
 
 /* ============ O FIO DA PÁGINA INTEIRA ============ */
-#fio-pagina{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0;overflow:visible}
+#fio-pagina{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:2;overflow:visible}
 #fio-pagina .base{fill:none;stroke:rgba(184,146,90,.13);stroke-width:1}
 #fio-pagina .vivo{fill:none;stroke:#e2c38e;stroke-width:1.15;stroke-linecap:round;filter:drop-shadow(0 0 3px rgba(214,179,124,.75));transition:stroke .9s,stroke-width .9s,filter .9s}
 #fio-pagina .ponta{fill:#fff4dc;filter:drop-shadow(0 0 6px #e8c88f) drop-shadow(0 0 14px rgba(232,200,143,.6))}
@@ -100,7 +101,7 @@ body.aceso #fio-pagina .base{stroke:rgba(214,179,124,.4)}
 .espelho .narra p.fecho{margin-top:20px;font-size:clamp(25px,2.6vw,34px);line-height:1.3;font-style:italic;color:var(--ouro-vivo)}
 
 /* ============ LEITURA (FIOS) ============ */
-.leitura{background:radial-gradient(70% 55% at 50% 55%,rgba(58,37,25,.9),transparent 75%);padding-bottom:clamp(80px,10vw,140px)}
+.leitura{background:radial-gradient(70% 55% at 50% 55%,rgba(118,88,62,.9),transparent 75%);padding-bottom:clamp(80px,10vw,140px)}
 .leitura .cab{text-align:center;max-width:820px;margin:0 auto}
 .leitura .cab .lede{margin:22px auto 0;max-width:30em}
 .ceu{position:relative;max-width:1200px;height:660px;margin:clamp(40px,6vw,70px) auto 0}
@@ -145,7 +146,7 @@ body.aceso #fio-pagina .base{stroke:rgba(214,179,124,.4)}
 .resposta .miudo{margin:28px auto 0}
 
 /* ============ TRAJETÓRIA ============ */
-.investigadora{background:linear-gradient(transparent,rgba(43,26,18,.95) 30%,rgba(43,26,18,.95) 75%,transparent)}
+.investigadora{background:linear-gradient(transparent,rgba(98,72,52,.95) 30%,rgba(98,72,52,.95) 75%,transparent)}
 .investigadora .grade{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
 .penumbra{position:sticky;top:8vh}
 .penumbra img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 8%;filter:sepia(.4) saturate(.8) brightness(.78) contrast(1.08);
@@ -186,8 +187,8 @@ body.aceso #fio-pagina .base{stroke:rgba(214,179,124,.4)}
 .caso .titulo .sobre{margin-bottom:16px;display:block}
 .caso .titulo h3{font-size:clamp(34px,4vw,56px);font-weight:200;letter-spacing:-.025em;line-height:1.05}
 .caderno{position:relative;padding:clamp(30px,4vw,48px) clamp(22px,3.4vw,44px) clamp(30px,4vw,48px) clamp(58px,6vw,84px);
-  background:linear-gradient(180deg,rgba(58,37,25,.55),rgba(43,26,18,.35));border:1px solid rgba(184,146,90,.16);border-radius:2px;
-  background-image:linear-gradient(180deg,rgba(58,37,25,.55),rgba(43,26,18,.35)),repeating-linear-gradient(180deg,transparent 0 37px,rgba(184,146,90,.06) 37px 38px)}
+  background:linear-gradient(180deg,rgba(118,88,62,.55),rgba(98,72,52,.35));border:1px solid rgba(184,146,90,.16);border-radius:2px;
+  background-image:linear-gradient(180deg,rgba(118,88,62,.55),rgba(98,72,52,.35)),repeating-linear-gradient(180deg,transparent 0 37px,rgba(184,146,90,.06) 37px 38px)}
 .caderno:before,.caderno .cheio{content:"";position:absolute;left:clamp(30px,3.4vw,44px);top:58px;bottom:58px;width:1px;background:var(--fio)}
 .caderno .cheio{background:linear-gradient(var(--ouro-vivo),var(--ouro));box-shadow:0 0 8px rgba(214,179,124,.6);bottom:auto;height:0}
 .passo{position:relative;padding-bottom:clamp(36px,4vw,52px);opacity:.36;transition:opacity 1s}
@@ -285,7 +286,7 @@ body.aceso .imagine:before{opacity:1}
 .rota.dest p{color:var(--texto)}
 
 /* ============ VOZES ============ */
-.vozes{text-align:center;background:linear-gradient(transparent,rgba(43,26,18,.9) 50%,transparent)}
+.vozes{text-align:center;background:linear-gradient(transparent,rgba(92,67,49,.9) 50%,transparent)}
 .vozes blockquote{font-weight:200;font-size:clamp(28px,3.5vw,48px);line-height:1.22;color:var(--champanhe);letter-spacing:-.015em;max-width:21em;margin:0 auto;min-height:5em;display:grid;place-items:center;transition:opacity .6s}
 .vozes cite{display:block;font-style:normal;margin-top:22px}
 .setas{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:30px}
@@ -317,6 +318,20 @@ details p{padding:0 0 28px;color:var(--texto);font-size:20px}
 footer{position:relative;z-index:1;border-top:1px solid var(--fio);padding:44px var(--mx) 110px;text-align:center}
 footer p{margin:0 auto}
 footer a{color:var(--champanhe);text-decoration:none}
+
+/* ============ SEÇÕES CLARAS (bege rosado) ============ */
+.claro{--texto:#4f3a2d;--champanhe:#2b1a12;--linho:#1f140e;--apagado:#7c6455;--ouro:#9b7442;--ouro-vivo:#8f6a3a;--fio:rgba(155,116,66,.32);
+  background:linear-gradient(180deg,#f4ebe4,#efe2d8);color:var(--texto)}
+.claro+.claro{border-top:1px solid rgba(155,116,66,.2)}
+.claro .chama{color:#2b1a12;border-color:rgba(155,116,66,.75);background:linear-gradient(180deg,rgba(214,179,124,.28),rgba(214,179,124,.1))}
+.claro .chama:before{background:#b8925a;box-shadow:0 0 8px 1px rgba(184,146,90,.5)}
+.claro .penumbra img{filter:sepia(.2) saturate(.9) brightness(.95) contrast(1.02)}
+.claro .palco img{filter:sepia(.25) saturate(.85) brightness(.95)}
+.claro .simbolo .c.on{fill:rgba(184,146,90,.14)}
+.claro .rota.dest{background:linear-gradient(90deg,rgba(184,146,90,.16),transparent 75%)}
+.claro summary:after{border-color:#9b7442}
+.claro ::selection{background:rgba(184,146,90,.3);color:#1f140e}
+.investigadora.claro{background:linear-gradient(180deg,#f4ebe4,#efe2d8)}
 
 .whats{pointer-events:none;position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:10px;padding:11px 18px 11px 13px;border-radius:999px;
   background:rgba(23,14,9,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--champanhe);text-decoration:none;font-family:var(--sans);font-size:16px;font-weight:300;
@@ -402,7 +417,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </header>
 
 <!-- VOCÊ SE RECONHECE -->
-<section class="cena espelho">
+<section class="cena espelho claro">
   <div class="w">
     <h2 data-fio="esq">Por fora, você dá conta de tudo.</h2>
     <div class="narra">
@@ -455,7 +470,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </section>
 
 <!-- TRAJETÓRIA -->
-<section class="cena investigadora" id="raquel">
+<section class="cena investigadora claro" id="raquel">
   <div class="w grade">
     <figure class="penumbra"><img loading="lazy" src="https://raquelpadilha.com.br/wp-content/uploads/2025/09/ANARAQUELPADILHA2-scaled.jpg" alt="Retrato de Raquel Padilha"></figure>
     <div class="corpo">
@@ -543,7 +558,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </section>
 
 <!-- MÉTODO 3D -->
-<section class="cena metodo" id="metodo">
+<section class="cena metodo claro" id="metodo">
   <div class="w">
     <div class="grade">
       <svg class="simbolo" viewBox="-20 -10 340 330" role="group" aria-label="Método 3D: mente, corpo e saúde" data-fio="centro">
@@ -590,7 +605,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </section>
 
 <!-- PROCESSO -->
-<section class="cena processo" style="padding-top:clamp(40px,6vw,90px)">
+<section class="cena processo claro">
   <div class="w">
     <p class="sobre" style="margin-bottom:20px">Acompanhamento 3D</p>
     <h3 class="chave" data-fio="esq">Um processo com princípio, meio e fim. <span class="num">12</span> sessões, cerca de três meses.</h3>
@@ -622,7 +637,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </section>
 
 <!-- CAMINHOS -->
-<section class="cena caminhos" style="padding-top:clamp(40px,6vw,90px)">
+<section class="cena caminhos claro">
   <div class="w">
     <div class="cab">
       <h2>Depois da clareza, o caminho certo para você.</h2>
@@ -657,7 +672,7 @@ footer a{color:var(--champanhe);text-decoration:none}
 </section>
 
 <!-- DÚVIDAS -->
-<section class="cena duvidas" style="padding-bottom:0">
+<section class="cena duvidas claro">
   <div class="w">
     <h2>Antes de agendar</h2>
     <details><summary>Como é o atendimento?</summary><p>Por videochamada, individual, em plataforma segura e com sigilo absoluto. Você só precisa de internet estável e de um lugar reservado.</p></details>
@@ -915,7 +930,7 @@ dim('mente');
 /* ================= VÍDEO ================= */
 document.getElementById('video').addEventListener('click',function(){
   const box=document.createElement('div');box.className='video';
-  const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/R2xSSZwNOSA?autoplay=1&rel=0';
+  const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/R2xSSZwNOSA?autoplay=1&rel=0&cc_load_policy=0&modestbranding=1';
   f.title='Vídeo da Raquel Padilha';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
   box.appendChild(f);this.replaceWith(box);
 },{once:true});
